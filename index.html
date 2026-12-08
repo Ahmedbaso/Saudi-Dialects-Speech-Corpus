@@ -1,3 +1,22 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <!DOCTYPE html>
 
 <html lang="en">
@@ -891,7 +910,40 @@
       margin: 0 8px;
     }
 
-    @media (max-width: 700px) {
+    footer .footer-team {
+      width: 100%;
+      min-width: 0;
+      margin-top: 7px;
+      text-align: left;
+    }
+
+    footer .footer-team-label {
+      color: var(--muted-text);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    footer .footer-team-names {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr));
+      max-width: 360px;
+      gap: 3px 10px;
+      list-style: none;
+      padding: 0;
+      margin: 5px 0 0;
+      color: var(--footer-color);
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    footer .footer-team-names li {
+      margin: 0;
+      padding: 0;
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 900px) {
       footer {
         display: flex;
         flex-direction: column;
@@ -943,6 +995,10 @@
 
       footer .footer-title-divider {
         display: inline;
+      }
+
+      footer .footer-team {
+        margin: 8px 0 10px;
       }
 
       footer .footer-separator {
@@ -2150,11 +2206,22 @@ Total Audio Duration Seconds: 119.4</pre>
       <span class="footer-project-name">Saudi Dialects Speech Corpus</span>
       <span class="footer-title-divider"> | </span>
       <span class="footer-project-type">Graduation Project</span>
+      <div class="footer-team" lang="en" dir="ltr">
+        <div class="footer-team-label">Project Team</div>
+        <ul class="footer-team-names">
+          <li>Ahmed Basoudan</li>
+          <li>Hamad Alsirhan</li>
+          <li>Khalid Almutairi</li>
+          <li>Hamad Almohsen</li>
+          <li>Faisal Aseeri</li>
+          <li>Abdullah Aldosari</li>
+        </ul>
+      </div>
     </div>
 
     <div class="footer-line footer-meta">
-      <a class="ksu-link footer-created" href="https://github.com/ahmedbaso" rel="noopener noreferrer" target="_blank" title="Visit Ahmed.Baso GitHub profile">
-        Created by Ahmed.Baso
+      <a class="ksu-link footer-supervisor" href="https://faculty.ksu.edu.sa/ar/ameftah" rel="noopener noreferrer" target="_blank" lang="en" dir="ltr" title="Visit Dr. Ali Hamid Meftah's faculty profile">
+        Supervised by Dr. Ali Hamid Meftah
       </a>
       <span class="footer-separator"> • </span>
       <a class="ksu-link footer-university" href="https://ksu.edu.sa/en" rel="noopener noreferrer" target="_blank" title="Visit King Saud University official website">
@@ -2382,3 +2449,8 @@ Total Audio Duration Seconds: 119.4</pre>
   </script>
 </body>
 </html>
+
+
+
+
+⋮⋮⋮⋮⋮⋮⋮⋮
